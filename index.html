@@ -62,45 +62,7 @@
             </div>
         </section>
         <section class = "destaque">
-            <h2 class = "produto">Produtos em destaque</h2>
-            <div class = "cards" id = "card">
-                <div class = "card">
-                    <img src = "./imgs/teclado_mecanico.jpg"
-                    alt = "Teclado mecanico"/>
-                    <h2>Teclado Mecânico RGB</h2>
-                    <p>R$ 189,90</p>
-                    <small>(12 em estoque)</small>
-                    <br/>
-                    <a href="./detalhes.html">Ver produto</a>
-                </div>
-                <div class = "card">
-                    <img src = "./imgs/mouse_gamer.jpg"
-                    alt = "Mouse gamer"/>
-                    <h2>Mouse Gamer RGB</h2>
-                    <p>R$ 89,90</p>
-                    <small>(5 em estoque)</small>
-                    <br/>
-                    <a href="./detalhes.html">Ver produto</a>
-                </div>
-                <div class = "card">
-                    <img src = "./imgs/headsetgamer.jpg"
-                    alt = "Headset gamer"/>
-                    <h2>Headset Gamer RGB</h2>
-                    <p>R$ 159,90</p>
-                    <small>(23 em estoque)</small>
-                    <br/>
-                    <a href="./detalhes.html">Ver produto</a>
-                </div>
-                <div class = "card">
-                    <img src = "./imgs/mousepad.jpg"
-                    alt = "Mousepad gamer"/>
-                    <h2>Mousepad Gamer RGB</h2>
-                    <p>R$ 69,90</p>
-                    <small>(10 em estoque)</small>
-                    <br/>
-                    <a href="./detalhes.html">Ver produto</a>
-                </div>
-            </div>
+            <div class = "cards" id = "cards"></div>
         </section>
     </main>
     <footer class = "rodape">
@@ -112,5 +74,15 @@
         </div>
     </footer>
     <script src="js/script.js" defer></script>
+    <script defer>
+        const dog_list = document.getElementById("cards");
+        dog_list.innerHTML = "";
+        window.addEventListener("load", function(e){
+            for(let i = 0; i < 4; i++){
+            let item = lista[i];
+            dog_list.append(item.card());
+            }
+    });
+    </script>
 </body>
 </html>    

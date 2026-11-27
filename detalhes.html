@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>NEXUS TECH</title>
+    <link rel="stylesheet" href="./estilo.css">
+    <link rel="icon" type="image/jpeg" href="./imgs/icone.jpg">
+</head>
+<body>
+    <header class="cabecalho" id="cabecalho">
+        <h1 class = "logo">NEXUS TECH</h1>
+        <nav class = "menu">
+            <a href="index.html">Inicio</a>
+            <a href="produtos.html">Produtos</a>
+        </nav>
+        <div class = "carrinho">
+            <span>&#9825</span>
+            <a href="#">Carrinho</a>
+        </div>
+    </header>
+    <section class="banner">
+            <div class = "banner-principal" id = "cards_details"></div>
+    </section>
+    <footer class = "rodape">
+        <div class = "footer-logo">
+            <p>NEXUS TECH| tecnlogia ao seu alcance</p>
+        </div>
+        <div class = "footer-links">
+            <p>sobre &bull; contato &bull; instagram</p>
+        </div>
+    </footer>
+    <script src="js/script.js" defer></script>
+    <script>
+    window.addEventListener("load", function(e){
+    const cards_details = document.getElementById("cards_details");
+    let parametros = window.location.search;
+    let pos = parametros.indexOf("=");
+    let id = parametros.substring(pos+1);
+    let item = lista.find(item => item.id == id);
+    cards_details.innerHTML = item.detalhe();
+  })
+</script>
+    </script>
+</body>
+</html>
