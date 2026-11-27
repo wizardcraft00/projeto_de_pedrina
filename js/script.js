@@ -35,7 +35,6 @@ class itens{
                 alt = "${this.nome}"/>
                 <h2>${this.nome}</h2>
                 <p>${this.preco}</p>
-                <p>${this.descricao}</p>
                 <small>${this.estoque}</small>
                 <br/>
                 <a href="./detalhes.html?id=${this.id}">Ver produto</a>

@@ -178,6 +178,7 @@ body{
     color: var(--destaques);
     transition: 0.5s ease;
     text-decoration: none;
+    border: 1px solid transparent;
 }
 .categoria:hover {
     background-color: var(--secundario);
