@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nexus Tech: acessórios e periféricos para elevar seu setup gamer.">
+  <title>NEXUS TECH | Tecnologia ao seu alcance</title>
+  <link rel="icon" href="./imgs/icone.jpg"><link rel="stylesheet" href="estilo.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<header class="cabecalho" id="cabecalho">
+  <a class="logo" href="index.html">NEXUS<span>TECH</span></a>
+  <nav class="menu" aria-label="Menu principal"><a class="ativo" href="index.html">Início</a><a href="produtos.html">Produtos</a><a class="menu-sobre" href="#sobre">Sobre</a></nav>
+  <button class="carrinho" type="button" data-open-cart>♧ <span>Carrinho</span><b class="cart-count">0</b></button>
+</header>
+<main>
+  <section class="hero container">
+    <div class="hero-texto"><span class="eyebrow">ACESSÓRIOS PARA O SEU SETUP</span><h1>Seu próximo nível<br><span>começa aqui.</span></h1>
+      <p>Encontre teclados, mouses, headsets e acessórios para acompanhar seu ritmo dentro e fora do jogo.</p>
+      <a class="btn" href="produtos.html">Explorar produtos <span>→</span></a>
+    </div>
+    <div class="hero-imagem"><img src="./imgs/setup_gamer.jpg" alt="Setup gamer com periféricos"></div>
+  </section>
+  <section class="container secao">
+    <div class="secao-topo"><div><span class="eyebrow">ENCONTRE O QUE PRECISA</span><h2>Escolha por categoria</h2></div></div>
+    <div class="categorias">
+      <a class="categoria" href="produtos.html?categoria=Teclados"><span>⌨</span><h3>Teclados</h3><p>Precisão em cada tecla</p></a>
+      <a class="categoria" href="produtos.html?categoria=Mouses"><span>🖱</span><h3>Mouses</h3><p>Controle e agilidade</p></a>
+      <a class="categoria" href="produtos.html?categoria=Headsets"><span>🎧</span><h3>Headsets</h3><p>Som e comunicação</p></a>
+      <a class="categoria" href="produtos.html?categoria=Acessórios"><span>✦</span><h3>Acessórios</h3><p>Complete seu setup</p></a>
+    </div>
+  </section>
+  <section class="container secao">
+    <div class="secao-topo"><div><span class="eyebrow">SELEÇÃO NEXUS</span><h2>Produtos em destaque</h2></div><a class="link-seta" href="produtos.html">Ver todos →</a></div>
+    <div class="cards" id="cards" aria-live="polite"></div>
+  </section>
+  <section class="container sobre" id="sobre"><div><span class="eyebrow">NEXUS TECH</span><h2>Tecnologia ao seu alcance.</h2><p>Reunimos periféricos e acessórios para você montar um espaço confortável, funcional e com a sua identidade.</p></div><div class="sobre-destaque"><strong>Seu setup.</strong><span>Seu estilo. Seu jogo.</span></div></section>
+</main>
+<footer class="rodape"><a class="logo" href="index.html">NEXUS<span>TECH</span></a><p>© 2026 NEXUS TECH — Tecnologia ao seu alcance.</p><a href="produtos.html">Conheça nossos produtos</a></footer>
+<div class="cart-overlay" id="cart-overlay" hidden><section class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title"><div class="cart-header"><h2 id="cart-title">Seu carrinho</h2><button type="button" class="fechar-carrinho" data-close-cart aria-label="Fechar">×</button></div><div id="cart-items"></div><div class="cart-total" id="cart-total"></div><button class="btn btn-full" type="button" id="checkout">Finalizar pedido</button><p class="cart-note">Demonstração: o pedido não é enviado nem cobrado.</p></section></div>
+<script>
+  const dog_list = document.getElementById("cards");
+  dog_list.innerHTML = "";
+
+  window.addEventListener("load", function(e) {
+    for (let i = 0; i < 4; i++) {
+      let item = lista[i];
+      dog_list.append(item.card());
+    }
+  });
+</script>
+</body></html>
